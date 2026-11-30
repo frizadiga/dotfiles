@@ -50,6 +50,9 @@
       "models": {
         "gemma4:e2b": {
           "name": "gemma4:e2b"
+        },
+        "gemma4:e2b-mlx": {
+          "name": "gemma4:e2b-mlx"
         }
       },
       "name": "Ollama",
@@ -73,5 +76,7 @@
   ],
   "plugins": [
     "opencode-add-dir"
-  ]
+  ],
+  "model": "ollama/gemma4:e2b-mlx",
+  "small_model": "ollama/gemma4:e2b-mlx"
 }

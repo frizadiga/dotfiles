@@ -8,5 +8,8 @@
     "messages_line_up": "alt+k",
     "messages_line_down": "alt+j",
     "input_newline": "shift+enter"
-  }
+  },
+  "plugin": [
+    "file://{env:HOME}/.config/opencode/plugins/orca-opencode-status-tui/tui.js"
+  ]
 }
