@@ -24,5 +24,6 @@
     "enabled": false,
     "scope": "cwd",
     "layout": "vertical"
-  }
+  },
+  "plugins": ["./herdr-opencode"]
 }
