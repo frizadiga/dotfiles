@@ -42,6 +42,15 @@
       "pluang": {
         "type": "remote",
         "url": "https://mcp.pluang.com/mcp"
+      },
+      "open-notebook": {
+        "type": "local",
+        "command": [
+          "{env:HOME}/.local/bin/open-notebook-mcp"
+        ],
+        "environment": {
+          "OPEN_NOTEBOOK_URL": "http://localhost:5055"
+        }
       }
     }
   },
