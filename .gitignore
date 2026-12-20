@@ -1,1 +1,2 @@
-opencode/plugins/
+opencode/plugins/*
+!opencode/plugins/ollama-latest-model.js

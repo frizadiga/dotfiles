@@ -56,14 +56,6 @@
   },
   "providers": {
     "ollama": {
-      "models": {
-        "gemma4:e2b": {
-          "name": "gemma4:e2b"
-        },
-        "gemma4:e2b-mlx": {
-          "name": "gemma4:e2b-mlx"
-        }
-      },
       "name": "Ollama",
       "package": "aisdk:@ai-sdk/openai-compatible",
       "settings": {
@@ -85,7 +77,5 @@
   ],
   "plugins": [
     "opencode-add-dir"
-  ],
-  "model": "ollama/gemma4:e2b-mlx",
-  "small_model": "ollama/gemma4:e2b-mlx"
+  ]
 }
