@@ -28,3 +28,7 @@ git:
       # pager: diff-so-fancy
       # delta has more granular diffing capabilities & support pin-pointing to the exact line of the change
       command: delta --dark --paging=never --line-numbers --hyperlinks --hyperlinks-file-link-format="lazygit-edit://{path}:{line}"
+disableStartupPopups: true
+update:
+  method: never
+  days: 0
