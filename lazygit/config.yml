@@ -29,6 +29,8 @@ git:
       # delta has more granular diffing capabilities & support pin-pointing to the exact line of the change
       command: delta --dark --paging=never --line-numbers --hyperlinks --hyperlinks-file-link-format="lazygit-edit://{path}:{line}"
 disableStartupPopups: true
+# Return straight to lazygit when the editor exits instead of waiting for Enter.
+promptToReturnFromSubprocess: false
 update:
   method: never
   days: 0
