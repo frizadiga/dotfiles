@@ -2,10 +2,8 @@ keybinding:
   universal:
     goInto: L
     return: H
-    prevItem: k
-    nextItem: j
-    prevItem-alt: <up>
-    nextItem-alt: <down>
+    prevItem: [k, <up>]
+    nextItem: [j, <down>]
     scrollLeft: ''
     scrollRight: ''
     nextScreenMode: '+'
